@@ -26,7 +26,7 @@ console_scripts = [
 
 install_requires = [
     "requests==2.29.0; python_version < '3.12'",
-    "requests==2.32.3; python_version >= '3.12'",
+    "requests==2.33.0; python_version >= '3.12'",
     "gevent==20.12.0; python_version < '3.12'",
     "gevent==24.2.1; python_version >= '3.12'",
     "greenlet==3.2.5; python_version >= '3.12'",
